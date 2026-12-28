@@ -103,7 +103,7 @@ export default function DemoPicker() {
         onClick={() => setOpen(true)}
         className="inline-flex items-center rounded-full border border-zinc-300 px-6 py-3 text-sm font-medium text-zinc-900 transition hover:bg-zinc-100"
       >
-        View AI Demo
+        See all my AI demos
       </button>
 
       {open && mounted && createPortal(

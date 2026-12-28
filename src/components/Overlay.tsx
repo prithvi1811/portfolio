@@ -3,7 +3,6 @@
 import { useState } from "react";
 import Link from "next/link";
 import { motion, MotionValue, useMotionValueEvent, useTransform } from "framer-motion";
-import DemoPicker from "./DemoPicker";
 import CountUp from "./CountUp";
 
 interface OverlayProps {
@@ -91,7 +90,12 @@ export default function Overlay({ scrollYProgress }: OverlayProps) {
                 Download Resume
               </Link>
 
-              <DemoPicker />
+              <a
+                href="#try"
+                className="inline-flex items-center rounded-full border border-zinc-300 px-6 py-3 text-sm font-medium text-zinc-900 transition hover:bg-zinc-100"
+              >
+                Try my AI demo
+              </a>
             </div>
           </div>
         </motion.section>

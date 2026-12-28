@@ -1,6 +1,7 @@
 import Link from "next/link";
 import { Download, Github, Linkedin, Mail } from "lucide-react";
 import type { ReactNode } from "react";
+import BillDemo from "./BillDemo";
 
 function highlight(text: string, terms: string[]): ReactNode[] {
   if (terms.length === 0) return [text];
@@ -389,6 +390,8 @@ export default function Resume() {
   return (
     <section className="bg-white px-6 py-24 text-zinc-700 sm:px-8 lg:px-12">
       <div className="mx-auto max-w-6xl space-y-20">
+        <BillDemo />
+
         <div id="experience">
           <SectionTitle
             eyebrow="Career"

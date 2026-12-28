@@ -3,11 +3,12 @@
 import { motion, useScroll, useSpring } from "framer-motion";
 
 const navItems = [
-  { num: "01", label: "Experience", href: "#experience" },
-  { num: "02", label: "Work", href: "#work" },
-  { num: "03", label: "Approach", href: "#approach" },
-  { num: "04", label: "Skills", href: "#skills" },
-  { num: "05", label: "Contact", href: "#contact" },
+  { num: "01", label: "Try it", href: "#try" },
+  { num: "02", label: "Experience", href: "#experience" },
+  { num: "03", label: "Work", href: "#work" },
+  { num: "04", label: "Approach", href: "#approach" },
+  { num: "05", label: "Skills", href: "#skills" },
+  { num: "06", label: "Contact", href: "#contact" },
 ];
 
 export default function FloatingNav() {
