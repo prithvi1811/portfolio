@@ -48,16 +48,16 @@ const experience = [
     period: "Mar 2023–Nov 2026",
     bullets: [
       {
-        text: "Directed cross-functional development with a 15-member team to launch Guidewire integrations for 20 carriers, tracking location inventory to scale capacity by 100,000+ vehicle lots quarterly.",
-        bold: ["15-member team", "20 carriers", "100,000+ vehicle lots quarterly"],
+        text: "Directed cross-functional development with a 15-member team to launch Guidewire integrations for 20 carriers, adding 100,000+ vehicle listings across the US and Canada in 6 months.",
+        bold: ["15-member team", "20 carriers", "100,000+ vehicle listings"],
       },
       {
         text: "Formulated multi-quarter roadmaps and product specifications for cross-border conversions, defining KPIs and acceptance criteria to align field operations with real-world lot pricing.",
         bold: [],
       },
       {
-        text: "Engineered an internal developer platform assistant, cutting doc search time from 1 week to 2 days while achieving 100% adoption and feature utilization across engineering.",
-        bold: ["cutting doc search time from 1 week to 2 days", "100% adoption"],
+        text: "Engineered an internal developer platform assistant, cutting new-engineer ramp-up from one week to two days while achieving 100% adoption and feature utilization across engineering.",
+        bold: ["cutting new-engineer ramp-up from one week to two days", "100% adoption"],
       },
       {
         text: "Pioneered automated data-sharing controls across the product lifecycle, eliminating 5+ hours daily of manual effort and yielding $700,000 in annual operational cost savings for the business.",
@@ -81,8 +81,8 @@ const experience = [
     period: "Nov 2019–Nov 2021",
     bullets: [
       {
-        text: "Spearheaded an operational feasibility study to transition facility sanitization in-house, analyzing vendor management workflows to reclaim $400,000 in annual external vendor expenditure.",
-        bold: ["$400,000 in annual external vendor expenditure"],
+        text: "Built the financial case for moving data sanitization (stripping sensitive patient and pricing data before external sharing) in-house, cutting costs by roughly $200,000 per quarter.",
+        bold: ["$200,000 per quarter"],
       },
       {
         text: "Engineered automated performance dashboards with BI teams, cutting monthly reporting from 25 to 10 hours while establishing KPIs to enhance executive visibility across international sites.",

@@ -14,7 +14,7 @@ const metrics = [
   { value: 20, suffix: "", label: "Carrier Integrations" },
   { value: 100, suffix: "K+", label: "Lots Onboarded" },
   { value: 1, suffix: "M+", label: "Inventory Units Added" },
-  { value: 30, suffix: "%", label: "Account Revenue Lift" },
+  { value: 30, suffix: "%", label: "Top Customer Purchase Growth" },
 ];
 
 function LabelTag({ text }: { text: string }) {
