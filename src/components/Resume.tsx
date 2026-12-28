@@ -24,11 +24,28 @@ function highlight(text: string, terms: string[]): ReactNode[] {
 
 const experience = [
   {
+    company: "Toyota Financial Services",
+    companyBlurb: "Auto loans and leases; the Remarketing team handles vehicles after they come off lease or finance.",
+    role: "Business System Analyst",
+    location: "Plano, TX",
+    period: "Dec 2026–Present",
+    bullets: [
+      {
+        text: "Joined the Remarketing team as the analyst between business stakeholders and technology, with a scope of requirements gathering, process mapping, functional documentation, and UAT in an Agile/Scrum team.",
+        bold: [],
+      },
+      {
+        text: "Focus on systems behind lease maturity, vehicle returns, valuation, and auction sales, building on 3.5+ years in online vehicle auctions.",
+        bold: [],
+      },
+    ],
+  },
+  {
     company: "Copart",
     companyBlurb: "Global online vehicle auction and remarketing marketplace for insurers, dealers, and buyers.",
     role: "Product Manager",
     location: "Dallas, TX",
-    period: "Mar 2023–Present",
+    period: "Mar 2023–Nov 2026",
     bullets: [
       {
         text: "Directed cross-functional development with a 15-member team to launch Guidewire integrations for 20 carriers, tracking location inventory to scale capacity by 100,000+ vehicle lots quarterly.",
@@ -127,7 +144,7 @@ const selectedWork = [
   },
   {
     title: "Analytics & KPI Framework",
-    period: "Copart · 2023–Present",
+    period: "Copart · 2023–2026",
     metric: "40% reduction in ad-hoc requests",
     metricColor: "text-violet-400",
     summary:

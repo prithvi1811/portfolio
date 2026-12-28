@@ -16,7 +16,7 @@ const projects = [
   },
   {
     title: 'Analytics & KPI Framework',
-    date: '2023–Present',
+    date: '2023–2026',
     description: 'Built self-serve analytics layer reducing ad-hoc reporting by 40% and accelerating cross-functional decisions.',
   },
 ];
